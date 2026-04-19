@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galaxy A03s Root Guide</title>
+
+<style>
+:root{
+  --primary:#6750a4;
+  --bg:#fef7ff;
+  --card:#ffffff;
+  --text:#1c1b1f;
+}
+
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+header{
+  background:var(--primary);
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:15px;
+}
+
+.card{
+  background:var(--card);
+  padding:18px;
+  margin-bottom:15px;
+  border-radius:14px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.button{
+  display:inline-block;
+  padding:8px 12px;
+  margin-top:6px;
+  background:var(--primary);
+  color:white;
+  text-decoration:none;
+  border-radius:10px;
+  font-size:13px;
+}
+
+.step{
+  margin-bottom:14px;
+  padding-bottom:10px;
+  border-bottom:1px solid #eee;
+}
+
+.warning{
+  color:red;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Galaxy A03s Root Magisk Guide</h1>
+  <p>SM-A037F | Stock & Custom ROM</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <b>✔ Tested on Stock ROM & Custom ROM</b>
+  </div>
+
+  <div class="card">
+
+    <div class="step">
+      <b>1. Unlock bootloader</b>
+      <p>Enable OEM unlocking from developer options. Reboot to download mode, hold volume up and confirm unlock. (will delete data)</p>
+    </div>
+
+    <div class="step">
+      <b>2. Flash vbmeta</b>
+      <p>Use a compatible Odin tool on your PC (windows) to apply vbmeta.</p>
+      <a class="button" href="Link">Download vbmeta</a>
+    </div>
+
+    <div class="step">
+      <b>3. Flash custom recovery</b>
+      <p>Install OrangeFox or TWRP recovery via download mode. They both give error 3 when something you install, you just need to flash another recovery.</p>
+      <a class="button" href="https://your-github/recovery.img">Download TWRP-Team-Win-Recovery-Project</a>
+      <a class="button" href="https://your-github/recovery.img">Download Orangefox-Buggy</a>
+    </div>
+
+    <div class="step">
+      <b>4. Flash Magisk</b>
+      <p>Flash Magisk installer package via Twrp or OrangeFox.</p>
+      <a class="button" href="https://your-github/magisk.zip">Download Magisk</a>
+    </div>
+
+    <div class="step">
+      <b>5. Install Magisk app</b>
+      <p>Boot system and install Magisk APK manually.</p>
+      <a class="button" href="https://your-github/magisk.apk">Download Magisk APK</a>
+    </div>
+
+    <div class="step">
+      <b>6. Finalize setup</b>
+      <p>Open Magisk app and complete setup, then reboot device.</p>
+    </div>
+
+    <p><b>✔ Root completed</b></p>
+
+    <p class="warning">
+      ⚠ Risk: brick / data loss / warranty void / no McDonalds app
+    </p>
+
+  </div>
+
+</div>
+
+</body>
+</html>
